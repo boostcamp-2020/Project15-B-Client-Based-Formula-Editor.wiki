@@ -1,5 +1,4 @@
-# Project15-B-Client-Based-Formula-Editor wiki
-## 참여자
+## 우리 팀원들 *^^*
 
 - J041 김석중
 - J112 안치현
