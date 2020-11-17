@@ -14,12 +14,4 @@
   </div>
 </details>
 
-### 회의록
-<details>
-  <summary><b>Week 1</b></summary>
-  <div markdown="1">
-    <ul>
-      <li> <a href="">11/17(화) 회의록</a> </li>
-    </ul>
-  </div>
-</details>
+### 🏇 회의록
