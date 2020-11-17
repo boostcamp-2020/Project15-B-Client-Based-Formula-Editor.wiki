@@ -2,4 +2,4 @@
 - [그라운드 룰](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 ### 리서치
-- [편집기 리서치](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D-%ED%8E%B8%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%84%9C%EC%B9%98)
+- [수식 편집기 사이트 리서치](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D-%ED%8E%B8%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%84%9C%EC%B9%98)
