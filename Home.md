@@ -1,9 +1,11 @@
 ## 우리 팀원들 *^^*
 
-- J041 김석중
-- J112 안치현
-- J179 전병재
-- J181 전우민
+| J041 김석중  | J112 안치현  |  J179 전병재  | J181 전우민|
+| :------------: | :------------: | :------------: | :------------: |
+|  ![](https://ca.slack-edge.com/T019JFET9H7-U01ADUWN2DN-c66f6f1b97ae-512)  |  ![](https://avatars3.githubusercontent.com/u/46911854?s=460&u=2a5405083f8fe7164eda4f3d0528e81136415333&v=4)  |  ![](https://ca.slack-edge.com/T019JFET9H7-U01A1UZAUQH-ab5312e06d0d-512)  |  ![](https://avatars3.githubusercontent.com/u/59194356?s=460&u=b47550fe377971a55d73cb8f588826d2e1383a9d&v=4)  |
+|    |    |   |    |
+
+
 
 ## 📅 데일리 스크럼
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 피어세션 |
