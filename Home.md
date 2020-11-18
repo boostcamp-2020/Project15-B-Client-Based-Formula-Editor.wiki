@@ -25,3 +25,7 @@
 | 3 | [11/30]() | [12/1]() | [12/2]() | [12/3]() | [12/4]() | 12/5 | []() |
 | 4 | [12/7]() | [12/8]() | [12/9]() | [12/10]() | [12/11]() | 12/12 | []() |
 | 5 | [12/14]() | [12/15]() | [12/16]() | [12/17]() | [12/18]() |  | []() |
+
+## 기획서
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vQFANtVHH4fl8yyc-CpG4G7rz7HQ6m_YOeDJwetsnVe9yKIaMxTEZxLxYyi-4O_8aQkGVrbtMkUJfQP/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>"
