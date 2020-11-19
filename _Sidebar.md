@@ -17,3 +17,4 @@
 
 - [수식 편집기 사이트 리서치](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D-%ED%8E%B8%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%84%9C%EC%B9%98)
 - [B조 기획서](https://docs.google.com/presentation/d/e/2PACX-1vQFANtVHH4fl8yyc-CpG4G7rz7HQ6m_YOeDJwetsnVe9yKIaMxTEZxLxYyi-4O_8aQkGVrbtMkUJfQP/embed?start=false&loop=false&delayms=3000&slide=id.p)
+- [Backlog](https://docs.google.com/spreadsheets/d/1Whg91xBsPuZCFKDpJzppVnxhlBDXxtJItBx2t-jHHds/edit#gid=0)
