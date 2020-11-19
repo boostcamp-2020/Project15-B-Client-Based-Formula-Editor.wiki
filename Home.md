@@ -9,7 +9,7 @@
 ## 🔥  데일리 스크럼
 | WEEK |  월  |  화  |  수  |  목  |  금  |  토  | 피어세션 |
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| 1 | 11/16 | [11/17](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/11.17%EC%9D%BC-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/18](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9) | [11/19]() | [11/20]() | 11/21 | []() |
+| 1 | 11/16 | [11/17](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/11.17%EC%9D%BC-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D) | [11/18](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9) | [11/19](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9) | [11/20]() | 11/21 | []() |
 | 2 | [11/23]() | [11/24]() | [11/25]() | [11/26]() | [11/27]() | 11/28 | []() |
 | 3 | [11/30]() | [12/1]() | [12/2]() | [12/3]() | [12/4]() | 12/5 | []() |
 | 4 | [12/7]() | [12/8]() | [12/9]() | [12/10]() | [12/11]() | 12/12 | []() |
