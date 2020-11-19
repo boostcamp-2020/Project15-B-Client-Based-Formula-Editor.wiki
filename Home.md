@@ -16,5 +16,7 @@
 | 5 | [12/14]() | [12/15]() | [12/16]() | [12/17]() | [12/18]() |  | []() |
 <br>
  
+## 📄 문서
 
-### [B조 기획서](https://docs.google.com/presentation/d/e/2PACX-1vQFANtVHH4fl8yyc-CpG4G7rz7HQ6m_YOeDJwetsnVe9yKIaMxTEZxLxYyi-4O_8aQkGVrbtMkUJfQP/embed?start=false&loop=false&delayms=3000&slide=id.ga2bd314eeb_5_15)
+[기획서](https://docs.google.com/presentation/d/e/2PACX-1vQFANtVHH4fl8yyc-CpG4G7rz7HQ6m_YOeDJwetsnVe9yKIaMxTEZxLxYyi-4O_8aQkGVrbtMkUJfQP/embed?start=false&loop=false&delayms=3000&slide=id.ga2bd314eeb_5_15)  
+[Backlog](https://docs.google.com/spreadsheets/d/1Whg91xBsPuZCFKDpJzppVnxhlBDXxtJItBx2t-jHHds/edit#gid=0)
