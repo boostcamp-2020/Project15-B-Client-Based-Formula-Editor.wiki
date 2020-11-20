@@ -19,4 +19,7 @@
 - [B조 기획서](https://docs.google.com/presentation/d/e/2PACX-1vQFANtVHH4fl8yyc-CpG4G7rz7HQ6m_YOeDJwetsnVe9yKIaMxTEZxLxYyi-4O_8aQkGVrbtMkUJfQP/embed?start=false&loop=false&delayms=3000&slide=id.p)
 - [Backlog](https://docs.google.com/spreadsheets/d/1Whg91xBsPuZCFKDpJzppVnxhlBDXxtJItBx2t-jHHds/edit#gid=0)
 
+### 주차 회고
+- [1주차 회고]()
+
 ### 📖 학습 정리
