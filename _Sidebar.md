@@ -23,3 +23,5 @@
 - [1주차 회고]()
 
 ### 📖 학습 정리
+
+- [MathQuill 라이브러리](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/MathQuill-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%9D%98-%EB%A9%94%EC%84%9C%EB%93%9C)
