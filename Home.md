@@ -3,7 +3,7 @@
 | J041 김석중  | J112 안치현  |  J179 전병재  | J181 전우민|
 | :------------: | :------------: | :------------: | :------------: |
 |  [![](https://ca.slack-edge.com/T019JFET9H7-U01ADUWN2DN-c66f6f1b97ae-512)](https://github.com/seokju2ng)  |  [![](https://ca.slack-edge.com/T019JFET9H7-U0198CKFH4P-45a10b2bfb5e-512)](https://github.com/enhakkore)  |  [![](https://ca.slack-edge.com/T019JFET9H7-U01A1UZAUQH-ab5312e06d0d-512)](https://github.com/ByeongjaeJeon)  |  [![](https://ca.slack-edge.com/T019JFET9H7-U01AD1AA6TS-d91af18e8a16-512)](https://github.com/Woomin-Jeon)  |
-|    |    |   |    |
+
 
 
 ## 🔥  데일리 스크럼
