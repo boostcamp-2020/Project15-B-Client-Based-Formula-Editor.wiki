@@ -9,6 +9,7 @@
       <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/17(화) 데일리 스크럼</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/18(수) 데일리 스크럼</a> </li>
       <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/19(목) 데일리 스크럼</a> </li>
+      <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/20(금) 데일리 스크럼</a> </li>
     </ul>
   </div>
 </details>
