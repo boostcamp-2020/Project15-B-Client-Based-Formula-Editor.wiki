@@ -1,22 +1,60 @@
 ### 🏁 Rules
-- [그라운드 룰](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [그라운드 룰](그라운드-룰)
 
 ### :fire: 데일리 스크럼
 <details>
   <summary><b>Week 1</b></summary>
   <div markdown="1">
-    <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/17(화) 데일리 스크럼</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/18(수) 데일리 스크럼</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/19(목) 데일리 스크럼</a> </li>
-      <li> <a href="https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%EB%82%B4%EC%9A%A9">11/20(금) 데일리 스크럼</a> </li>
-    </ul>
+    - [11/17(화) 데일리 스크럼](1주차-화요일-스크럼-내용)
+    - [11/18(수) 데일리 스크럼](1주차-수요일-스크럼-내용)
+    - [11/19(목) 데일리 스크럼](1주차-목요일-스크럼-내용)
+    - [11/20(금) 데일리 스크럼](1주차-금요일-스크럼-내용)
+  </div>
+</details>
+<details>
+  <summary><b>Week 2</b></summary>
+  <div markdown="2">
+    - [11/23(월) 데일리 스크럼](2주차-월요일-스크럼-내용)
+    - [11/24(화) 데일리 스크럼](2주차-화요일-스크럼-내용)
+    - [11/25(수) 데일리 스크럼](2주차-수요일-스크럼-내용)
+    - [11/26(목) 데일리 스크럼](2주차-목요일-스크럼-내용)
+    - [11/27(금) 데일리 스크럼](2주차-금요일-스크럼-내용)
+  </div>
+</details>
+<details>
+  <summary><b>Week 3</b></summary>
+  <div markdown="3">
+    - [11/30(월) 데일리 스크럼](3주차-월요일-스크럼-내용)
+    - [12/1(화) 데일리 스크럼](3주차-화요일-스크럼-내용)
+    - [12/2(수) 데일리 스크럼](3주차-수요일-스크럼-내용)
+    - [12/3(목) 데일리 스크럼](3주차-목요일-스크럼-내용)
+    - [12/4(금) 데일리 스크럼](3주차-금요일-스크럼-내용)
+  </div>
+</details>
+<details>
+  <summary><b>Week 4</b></summary>
+  <div markdown="1">
+    - [12/7(월) 데일리 스크럼](4주차-월요일-스크럼-내용)
+    - [12/8(화) 데일리 스크럼](4주차-화요일-스크럼-내용)
+    - [12/9(수) 데일리 스크럼](4주차-수요일-스크럼-내용)
+    - [12/10(목) 데일리 스크럼](4주차-목요일-스크럼-내용)
+    - [12/11(금) 데일리 스크럼](4주차-금요일-스크럼-내용)
+  </div>
+</details>
+<details>
+  <summary><b>Week 5</b></summary>
+  <div markdown="1">
+    - [12/14(월) 데일리 스크럼](5주차-월요일-스크럼-내용)
+    - [12/15(화) 데일리 스크럼](5주차-화요일-스크럼-내용)
+    - [12/16(수) 데일리 스크럼](5주차-수요일-스크럼-내용)
+    - [12/17(목) 데일리 스크럼](5주차-목요일-스크럼-내용)
+    - [12/18(금) 데일리 스크럼](5주차-금요일-스크럼-내용)
   </div>
 </details>
 
 ### 📙 회의록
 
-- [수식 편집기 사이트 리서치](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/%EC%88%98%EC%8B%9D-%ED%8E%B8%EC%A7%91%EA%B8%B0-%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%84%9C%EC%B9%98)
+- [수식 편집기 사이트 리서치]수식-편집기-사이트-리서치)
 - [B조 기획서](https://docs.google.com/presentation/d/e/2PACX-1vQFANtVHH4fl8yyc-CpG4G7rz7HQ6m_YOeDJwetsnVe9yKIaMxTEZxLxYyi-4O_8aQkGVrbtMkUJfQP/embed?start=false&loop=false&delayms=3000&slide=id.p)
 - [Backlog](https://docs.google.com/spreadsheets/d/1Whg91xBsPuZCFKDpJzppVnxhlBDXxtJItBx2t-jHHds/edit#gid=0)
 
@@ -25,4 +63,4 @@
 
 ### 📖 학습 정리
 
-- [MathQuill 라이브러리](https://github.com/boostcamp-2020/Project15-B-Client-Based-Formula-Editor/wiki/MathQuill-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC%EC%9D%98-%EB%A9%94%EC%84%9C%EB%93%9C)
+- [MathQuill 라이브러리](MathQuill-라이브러리의-메서드)
