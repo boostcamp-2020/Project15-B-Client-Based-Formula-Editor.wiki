@@ -87,5 +87,6 @@
 - [Redux useSelector 훅 최적화](Redux-useSelector-훅-최적화)
 - [styled-components의 attrs 속성](styled-components-attrs)
 - [JavaScript에서 클립보드에 copy하기](JavaScript에서-클립보드에-copy하는-방법)
-- [JavaScript에서 이미지 파일을 다운받는 방법](JavaScript에서-이미지-파일을-다운받는-방법)
+- [JavaScript에서 이미지 파일 다운](JavaScript에서-이미지-파일을-다운받는-방법)
+- [URL을 인코딩하고 디코딩하기](URL을-인코딩하고-디코딩하기)
 - [image파일을 import하는 컴포넌트에 대한 테스트 에러 해결방법](image파일을-import하는-컴포넌트에-대한-테스트-에러-해결방법)
