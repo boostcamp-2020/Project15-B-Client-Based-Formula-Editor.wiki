@@ -83,4 +83,5 @@
 - [Redux-toolkit의 목적](Redux-toolkit의-목적)
 - [Redux-thunk](Redux-thunk)
 - [Redux 미들웨어 만들기](Redux-미들웨어-만들기)
+- [Redux의 getState 함수는 read-only?](Redux의-getState-함수는-read-only%3F)
 - [Redux useSelector 훅 최적화](Redux-useSelector-훅-최적화)
